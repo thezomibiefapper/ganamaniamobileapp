@@ -1,0 +1,6 @@
+{
+  "name": "Gana Mania",
+  "description": "Offline-ready 3K-8K vertical rhythm game for Android with smooth multi-touch finger controls, real-time synth tracks, and on-device audio charting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
